@@ -12,6 +12,6 @@ Xcode的项目在文件夹安排方面我暂时有点儿不理解，会重复项
 虽然可以通过GUI来配置Git，但是我尝试多次后难以理解具体怎么操作的，所以还是手工（其实也非常简单）
 
 - 进入Xcode建立的`.xcodeproj`文件夹下，这里是`practiCe-PAT.xcodeproj`
-- 配置gitignore http://www.gitignore.io/。再把`practiCe-PAT.xcodeproj`写进进`.gitignore`文件中去
+- 配置[gitignore](http://www.gitignore.io/)。再把`practiCe-PAT.xcodeproj`写进`.gitignore`文件中去
 - git init
 - git remote add origin <地址>
