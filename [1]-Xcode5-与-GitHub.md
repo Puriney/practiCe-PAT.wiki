@@ -11,6 +11,8 @@
 - git init
 - git remote add origin <地址>
 
+Xcode有“commit+push”组拳一套，更加方便。
+
 Xcode的项目在文件夹安排方面我暂时有点儿不理解，会重复项目名字而多一层文件夹，如图：
 ![](http://imglf2.ph.126.net/Mdxk6uYeCoWtdTIKbcusFg==/6619092984560462300.png)
 
