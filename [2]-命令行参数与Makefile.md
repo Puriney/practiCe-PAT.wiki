@@ -32,3 +32,6 @@ Xcode作为一个IDE完全有构建、编译、清空所有与`make`一样的功
 参考[这里](http://www.opensourceforu.com/2012/06/gnu-make-in-detail-for-beginners/)实现了目前这个可以成功编译的[Makefile](https://github.com/Puriney/practiCe-PAT/blob/f3c7fd601b64d4ad87ef2029af7ebede1e108713/practiCe-PAT/Makefile)。谨记Makefile比较笨，没法处理空格，所以全都是Tab (\t)，否则make时无法执行。
 
 捎带一句，参考[这里](https://www3.ntu.edu.sg/home/ehchua/programming/cpp/gcc_make.html#zz-2.3)我知道我这种写法大概是比较笨的。
+
+---
+明日继续填猪肚
