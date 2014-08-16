@@ -6,12 +6,12 @@
 
 ## 配置GitHub
 
-Xcode的项目在文件夹安排方面我暂时有点儿不理解，会重复项目名字而多一层文件夹，如图：
-![](http://imglf2.ph.126.net/Mdxk6uYeCoWtdTIKbcusFg==/6619092984560462300.png)
-
-虽然可以通过GUI来配置Git，但是我尝试多次后难以理解具体怎么操作的，所以还是手工（其实也非常简单）
-
 - 进入Xcode建立的`.xcodeproj`文件夹下，这里是`practiCe-PAT.xcodeproj`
 - 配置[gitignore](http://www.gitignore.io/)。再把`practiCe-PAT.xcodeproj`写进`.gitignore`文件中去
 - git init
 - git remote add origin <地址>
+
+Xcode的项目在文件夹安排方面我暂时有点儿不理解，会重复项目名字而多一层文件夹，如图：
+![](http://imglf2.ph.126.net/Mdxk6uYeCoWtdTIKbcusFg==/6619092984560462300.png)
+
+虽然可以通过GUI来配置Git，但是我尝试多次后难以理解具体怎么操作的，所以还是手工（其实也非常简单）比较清晰。
