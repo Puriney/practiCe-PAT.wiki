@@ -27,4 +27,8 @@ int main(int argc, char const *argv[])
 
 Xcode作为一个IDE完全有构建、编译、清空所有与`make`一样的功能，只是有一个很尴尬的局面是Xcode会把编译好的程序存在一个名为`Product`的地方，而这个地方每次我都是`Show in Finder`来找到的，很是麻烦。直接了当地在终端里`make`更加直接。
 
-我这里只需要产生一个程序文件即可，我猜[seqtk](https://github.com/lh3/seqtk/blob/0e3ac9cd4ed21fe6da123244e7ce3854ed136091/Makefile#L4-L13）的`Makefile`是产生多个，所以我暂时不学他的。参考[这里](http://www.opensourceforu.com/2012/06/gnu-make-in-detail-for-beginners/)实现了目前这个可以成功编译的[Makefile](https://github.com/Puriney/practiCe-PAT/blob/f3c7fd601b64d4ad87ef2029af7ebede1e108713/practiCe-PAT/Makefile)。捎带一句，参考[这里](https://www3.ntu.edu.sg/home/ehchua/programming/cpp/gcc_make.html#zz-2.3)我知道我这种写法大概是比较笨的。
+我这里只需要产生一个程序文件即可，我猜[seqtk](https://github.com/lh3/seqtk/blob/0e3ac9cd4ed21fe6da123244e7ce3854ed136091/Makefile#L4-L13)的`Makefile`是产生多个，所以我暂时不学他的。
+
+参考[这里](http://www.opensourceforu.com/2012/06/gnu-make-in-detail-for-beginners/)实现了目前这个可以成功编译的[Makefile](https://github.com/Puriney/practiCe-PAT/blob/f3c7fd601b64d4ad87ef2029af7ebede1e108713/practiCe-PAT/Makefile)。谨记Makefile比较笨，没法处理空格，所以全都是Tab (\t)，否则make时无法执行。
+
+捎带一句，参考[这里](https://www3.ntu.edu.sg/home/ehchua/programming/cpp/gcc_make.html#zz-2.3)我知道我这种写法大概是比较笨的。
